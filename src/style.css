@@ -693,7 +693,7 @@ body:has(dialog[open]){overflow:hidden}
  .guide-label{padding-inline:13px}
 }
 @container(max-width:360px){
- .chapter-index{display:none}
+ .chapter-index,.persec .ic{display:none}
  .chapter-badge{padding:4px 8px}
  .guide-label:before,.guide-label:after{display:none}
  .guide-label{padding-inline:9px}
