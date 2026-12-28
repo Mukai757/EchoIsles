@@ -1,0 +1,12 @@
+'use strict';
+const assert = require('node:assert/strict');
+const {readFileSync} = require('node:fs');
+const {execFileSync} = require('node:child_process');
+const {join} = require('node:path');
+const target = join(__dirname,'..','dist','时空编织者·回声群岛.html');
+const old = readFileSync(target);
+execFileSync(process.execPath,[join(__dirname,'build.cjs')],{stdio:'inherit'});
+const built = readFileSync(target);
+assert.ok(old.equals(built), 'dist 已过期，构建已更新 HTML。核对差异后连同源文件一并提交。');
+assert.ok(!/(?:src|href)\s*=\s*["'](?:https?:)?\/\//i.test(built.toString('utf8')), '发现外部依赖');
+console.log('Offline HTML matches source.');

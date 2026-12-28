@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101a39">
+<meta name="description" content="点击星钟，在静止的海上编织时间。五次远航，三个结局，一封来自旧港的信。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>时空编织者 · 回声群岛</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22%23101a39%22%20stroke%3D%22%23d8b77c%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M9%209L32%2025%2055%209%2039%2032%2055%2055%2032%2039%209%2055%2025%2032Z%22%20fill%3D%22%239983d8%22%2F%3E%3Cpath%20d%3D%22M32%200L39%2025%2064%2032%2039%2039%2032%2064%2025%2039%200%2032%2025%2025Z%22%20fill%3D%22%23eef4ff%22%2F%3E%3Cpath%20d%3D%22M32%2014L41%2032%2032%2050%2023%2032Z%22%20fill%3D%22%2383dfff%22%20stroke%3D%22%23273977%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M32%2049L40%2032%2032%2035Z%22%20fill%3D%22%23535ab7%22%2F%3E%3C%2Fsvg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="symbols" aria-hidden="true"></div>
+<div id="app">
+<header class="top">
+ <div id="brand"></div>
+ <div class="treasury" id="bank"></div>
+ <nav class="tools" id="tools" aria-label="游戏菜单"></nav>
+</header>
+<div id="storageWarning" hidden></div>
+<main>
+ <div class="left">
+  <section class="scene" aria-label="回声群岛">
+   <canvas id="sea" aria-hidden="true"></canvas>
+   <div class="vignette"></div>
+   <button id="dial" type="button" aria-label="点击或长按编织时间，也可按住空格键"></button>
+   <div class="scene-top" id="chapter"></div>
+   <div class="wealth" id="wealth"></div>
+   <div id="bonus"></div>
+   <div id="guide"></div>
+   <div id="shooting"></div>
+   <div id="basin"></div>
+   <i class="filigree top-l"></i><i class="filigree top-r"></i><i class="filigree bottom-l"></i><i class="filigree bottom-r"></i>
+  </section>
+  <section class="forge frame" id="forge" aria-label="点击升级"></section>
+  <div id="mission"></div>
+ </div>
+ <section class="lab frame" aria-label="工坊">
+  <nav class="tabs" id="tabs" aria-label="工坊面板"></nav>
+  <div id="panel" tabindex="-1"></div>
+ </section>
+</main>
+</div>
+<div id="alerts" role="status" aria-live="polite" aria-atomic="true"></div>
+<dialog id="popup" aria-labelledby="popupTitle">
+ <div id="modal-head"></div>
+ <div id="modal-content"></div>
+</dialog>
+<input id="openSave" type="file" accept=".json,application/json" hidden>
+<noscript>请在浏览器中启用 JavaScript，然后重新打开游戏。全部内容均可离线运行。</noscript>
+<script>/*SCRIPTS*/</script>
+</body>
+</html>

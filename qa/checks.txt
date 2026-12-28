@@ -1,0 +1,77 @@
+
+> node tools/build.cjs
+时空编织者·回声群岛.html 270753 bytes
+
+> node test/engine.cjs
+PASS Accrual, thresholds and separation of balances 6ms
+PASS Eight strictly stronger click evolutions with untouched timers and wallet 3ms
+PASS Geometric MAX and exact milestone pricing 7ms
+PASS Astral board, operators, swaps, loadouts, focus and non-recursion 2ms
+PASS Trading cooldown, temporary effects, radio and achievements pay once 3ms
+PASS Time-fragment pool adjacency, carry-over and burst harvesting 185ms
+PASS Offline income equivalent to foreground simulation and 24h cap 396ms
+PASS Prestige, locked endings, scholarship refunds, trials and endless log 3ms
+PASS Hostile/corrupt imports, backup recovery and lease takeover 2ms
+    normal per run in seconds 656, 400, 1600, 1715, 3310 total 7681
+    casual per run in seconds 881, 450, 1930, 1970, 4140 total 9371
+    rush per run in seconds 387, 288, 756, 1160, 1942 total 4533
+    idle per run in seconds 1591, 2100, 3000, 6600, 17400 total 30691
+PASS Pacing through all five chapters via gameplay actions only 503ms
+
+> node test/sim.cjs
+normal sec 7680.999999999999 [ 656, 400, 1600, 1715, 3310 ] 1 12.12.4.1.1.6.1.6.5.3.1.1 4.3.1.2.2.1.2.2.1
+casual sec 9371 [ 881, 450, 1930, 1970, 4140 ] 1 12.12.4.1.1.6.1.6.5.4.1.1 4.3.1.2.2.1.2.2.1
+rush sec 4533 [ 387, 288, 756, 1160, 1942 ] 1 11.11.4.1.1.6.1.6.4.2.1.0 4.3.1.2.2.1.2.2.1
+idle sec 30691 [ 1591, 2100, 3000, 6600, 17400 ] 1 12.12.4.1.1.6.1.1.5.5.1.4 2.2.1.4.3.1.2.2.1
+
+> node test/endurance.cjs
+Endless voyages 6–25, minutes 165, 60, 25, 260, 35, 30, 25, 25, 25, 25, 25, 25, 25, 30, 35, 40, 45, 50, 60, 65
+Final account 25 runs / 55 badges / 3 endings / 3 vows
+Missing []
+
+> node test/play.cjs
+PASS input, purchase, reload, music, save/export/import, corrupt-file rejection, radio, badges
+PASS browser U/E shortcuts and click-only evolution
+PASS meteor, market, exchange, hire, boost, grid operators, swap plans, batch, collection
+PASS first voyage, final voyage, true ending, NG+, trials, lessons and pre-voyage restore
+PASS offline jobs and two-tab ownership transfer
+
+> node test/recovery.cjs
+PASS recovery none
+PASS recovery quota
+PASS recovery recover
+PASS recovery late
+
+> node test/layout.cjs
+Overflow findings []
+
+> node test/preview.cjs
+PASS layout 1440x900
+PASS layout 1280x720
+PASS layout 1920x1080
+PASS layout 1040x720
+PASS layout 390x844
+PASS layout 320x660
+
+> node test/postcards.cjs
+PASS all endings, three collectible 1800x860 PNG postcards
+
+> node test/stage.cjs
+[]
+
+> node test/scenes.cjs
+
+> node test/art.cjs
+PASS all six chapter skies and daylight phases, nine clock faces, resonance, tap grouping, motion and reduced motion
+PASS SVG library and all 12 active connections aligned on desktop/mobile, focus change and six illustrated story pages
+PASS current-time readout and control collision checks with scientific notation across 13 viewports
+
+> node test/gallery.cjs
+PASS gallery harbor
+PASS gallery loom
+PASS gallery market-mid
+PASS gallery sky-sails
+PASS gallery dawn
+PASS gallery endless
+
+All checks passed.
